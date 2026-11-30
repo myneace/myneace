@@ -106,6 +106,9 @@ workstation:  Windows 11 Pro + Ubuntu 22.04 LTS (Server / HPC)
 <a href="https://github.com/myneace?tab=repositories">
   <img src="https://img.shields.io/badge/Projects-6366f1?style=for-the-badge&logo=git&logoColor=white" alt="Projects" />
 </a>
+<a href="https://discord.com/users/1542174067195510856">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</a>
 
 <br/><br/>
 
